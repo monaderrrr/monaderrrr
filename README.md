@@ -76,11 +76,6 @@ skills in software development.
 <img src="https://skillicons.dev/icons?i=react,next,tailwind,bootstrap,jquery" />
 </p>
 
-### 📱 Mobile Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=reactnative,expo" />
-</p>
 
 ### 🧠 State Management
 
